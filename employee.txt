@@ -1,5 +1,5 @@
-Employee ID: 
-Employee Name:
-Department:
-Designation:
-Salary:
+Employee ID: 01 
+Employee Name: Ansh Pathak
+Department: CSE
+Designation: Student
+Salary: 0
