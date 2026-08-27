@@ -4,3 +4,5 @@ Department: CSE
 Designation: Student
 Salary: 0
 Backlog: 0
+Attendance: 100%
+Marks: Avg
